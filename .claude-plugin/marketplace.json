@@ -1,0 +1,14 @@
+{
+  "name": "civil-complaint",
+  "owner": {
+    "name": "civil-complaint-drafting contributors"
+  },
+  "description": "변호사 없이 민사 소송을 하려는 분을 위한 소장 작성 도우미",
+  "plugins": [
+    {
+      "name": "civil-complaint-drafting",
+      "source": "./",
+      "description": "민사 소장 작성 도우미: 법원 양식의 소장, 호증 사본, 제출 안내"
+    }
+  ]
+}
