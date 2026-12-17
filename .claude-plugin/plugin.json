@@ -1,5 +1,6 @@
 {
   "name": "civil-complaint-drafting",
+  "displayName": "소장 작성",
   "version": "1.7.1",
   "description": "민사 소장 작성 도우미: 사실관계와 증거 사진·PDF를 받아 법원 양식의 소장(DOCX·PDF), 호증 번호를 붙인 증거 사본, 제출 안내를 만든다.",
   "license": "MIT",
