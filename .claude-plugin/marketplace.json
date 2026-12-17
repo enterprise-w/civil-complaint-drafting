@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "civil-complaint-drafting",
-      "displayName": "소장 작성",
+      "displayName": "나홀로 소송 소장 작성",
       "source": "./",
       "description": "민사 소장 작성 도우미: 법원 양식의 소장, 호증 사본, 제출 안내"
     }
