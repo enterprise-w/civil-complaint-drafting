@@ -151,4 +151,4 @@ npx skills add enterprise-w/civil-complaint-drafting
 
 ## 라이선스
 
-MIT. 스킬에 함께 담은 pypdf, typing_extensions, Noto Serif KR 글자 윤곽은 각자의 라이선스를 따릅니다([LICENSE](LICENSE) 끝).
+MIT. 스킬에 함께 담은 pypdf, typing_extensions, Noto Serif KR 글자 윤곽은 각자의 라이선스를 따릅니다([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
